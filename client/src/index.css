@@ -1,0 +1,95 @@
+/* ===== Custom Quran + Urdu Fonts ===== */
+
+@font-face {
+  font-family: 'Alvi Nastaleeq';
+  src: url('/fonts/AlviNastaleeq.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jameel Noori Nastaleeq';
+  src: url('/fonts/Jameel Noori Nastaleeq Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'KFGQPC Uthmanic Script HAFS';
+  src: url('/fonts/KFGQPC Uthmanic Script HAFS Regular.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Muhammadi';
+  src: url('/fonts/Muhammadi.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Quran';
+  src: url('/fonts/quran.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* For general text */
+body {
+  font-family: 'Jameel Noori Nastaleeq', serif;
+}
+
+.arabic {
+  font-family: 'Muhammadi', serif;
+  font-size: 1.8rem;
+  line-height: 3rem;
+}
+.font-\[Alvi\ Nastaleeq\] {
+  font-family: 'Alvi Nastaleeq', serif;
+}
+.font-\[Muhammadi\] {
+  font-family: 'Muhammadi', serif;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --glass: rgba(255,255,255,.6); --glass-dark: rgba(31,41,55,.6); }
+body { font-family: 'Noto Nastaliq Urdu','Scheherazade',serif; }
+.card { @apply rounded-2xl p-5 shadow-lg bg-white dark:bg-gray-800; }
+.btn  { @apply px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white; }
+.select { @apply border rounded-lg p-2 bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-700; }
+.arabic { font-size: 1.6rem; line-height: 2.6rem; }
+
+
+body {
+  font-family: system-ui, 'Segoe UI', Tahoma, sans-serif;
+}
+/* ====== Dropdown Styles Fix (Light + Dark Mode) ====== */
+
+select,
+select option {
+  color: #111; /* default dark text for light mode */
+  background-color: #fff;
+}
+
+html.dark select,
+html.dark select option {
+  color: #eee; /* light text for dark mode */
+  background-color: #222; /* dark dropdown background */
+}
+
+/* Add nice rounded look */
+select {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 6px 10px;
+  transition: all 0.2s ease;
+}
+
+select:focus {
+  outline: none;
+  border-color: #059669; /* emerald accent */
+  box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.3);
+}
+option:hover {
+  background-color: #059669 !important;
+  color: white !important;
+}
